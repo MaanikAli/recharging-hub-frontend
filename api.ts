@@ -1,7 +1,7 @@
 
 /// <reference types="vite/client" />
 
-const API_BASE_URL = import.meta.env.DEV ? 'https://recharging-hub-backend.vercel.app/api' : '/api';
+const API_BASE_URL = 'https://recharging-hub-backend.vercel.app/api';
 
 
 const getAuthHeaders = () => {
